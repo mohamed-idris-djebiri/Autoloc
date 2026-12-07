@@ -1,0 +1,8 @@
+autoloc.db
+autoloc.db-wal
+autoloc.db-shm
+*.log
+backups/
+data/
+watchdog_autoloc.vbs
+__pycache__/
